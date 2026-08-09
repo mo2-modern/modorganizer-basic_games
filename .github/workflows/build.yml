@@ -27,7 +27,7 @@ jobs:
         working-directory: ${{ github.workspace }}/build
         shell: pwsh
         run: |
-          cmake --preset vs2022-windows "-DCMAKE_INSTALL_PREFIX=${{ github.workspace }}/install" "-DVCPKG_MANIFEST_FEATURES=standalone"
+          cmake --preset vs2026-windows "-DCMAKE_INSTALL_PREFIX=${{ github.workspace }}/install" "-DVCPKG_MANIFEST_FEATURES=standalone"
 
       - name: Build Basic Games Plugin
         working-directory: ${{ github.workspace }}/build
